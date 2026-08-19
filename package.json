@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "@prisma/client": "^7.9.1",
+    "lucide-react": "^1.33.0"
+  },
+  "devDependencies": {
+    "prisma": "^6.12.0"
+  }
+}
